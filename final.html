@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Guidance Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎓 Career Guidance Platform</h1>
+  <p>Personalized guidance based on marks, interest & quiz</p>
+</header>
+
+<!-- Login / Signup -->
+<div class="container slide active" id="slideLogin">
+  <h2>Login / Signup</h2>
+  <input type="text" id="name" placeholder="Enter Name (for signup)">
+  <input type="text" id="mobile" placeholder="Enter Mobile Number">
+  <input type="password" id="password" placeholder="Enter Password">
+  <button id="signupBtn">Signup</button>
+  <button id="loginBtn">Login</button>
+  <p id="authMsg"></p>
+</div>
+
+<!-- Marks Upload -->
+<div class="container slide" id="slideMarks">
+  <h2>Upload Marksheet & Enter Marks</h2>
+  <select id="level" onchange="showMarksFields()">
+    <option value="">-- Select Level --</option>
+    <option value="10th">Class 10th</option>
+    <option value="12th">Class 12th</option>
+    <option value="college">College</option>
+  </select>
+  <div id="marksFields"></div>
+  <div class="navButtons"><button onclick="prevSlide()">Prev</button><button onclick="nextSlide()">Next</button></div>
+</div>
+
+<!-- Interest Selection -->
+<div class="container slide" id="slideInterest">
+  <h2>Select Your Interest</h2>
+  <select id="interest">
+    <option value="tech">Technology</option>
+    <option value="medicine">Medicine</option>
+    <option value="business">Business</option>
+    <option value="creativity">Creativity</option>
+    <option value="government">Government</option>
+  </select>
+  <div class="navButtons"><button onclick="prevSlide()">Prev</button><button onclick="startQuiz()">Next</button></div>
+</div>
+
+<!-- Quiz -->
+<div class="container slide" id="slideQuiz">
+  <h2>Quiz</h2>
+  <div id="quizBox"></div>
+</div>
+
+<!-- Suggestion -->
+<div class="container slide" id="slideSuggestion">
+  <h2>Suggestion</h2>
+  <div id="suggestionBox"></div>
+  <div class="navButtons"><button onclick="prevSlide()">Prev</button><button onclick="nextSlide()">Next</button></div>
+</div>
+
+<!-- Roadmap -->
+<div class="container slide" id="slideRoadmap">
+  <h2>Roadmap</h2>
+  <div id="roadmapBox"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
